@@ -40,7 +40,7 @@ Herramientas: Transformers, PEFT, Unsloth, LLaMA-Factory, Axolotl. Referencias: 
 Distinguir costo computacional de una ejecución, costo integral de desarrollo (datos, personal, experimentos, postentrenamiento, seguridad) y operación permanente (inferencia, disponibilidad, usuarios). Una empresa, Estado o consorcio puede entrenar a gran escala si dispone de recursos; no es exclusivo de compañías grandes.
 Fórmula de alquiler: C = GPU × horas × USD/GPU-hora. Escenario hipotético: 10.000 GPU × 90 días × 24 horas × USD 3 = USD 64,8 millones; 21,6 millones de horas GPU; USD 720.000 diarios. No es un presupuesto real. Evitar doble contabilización de energía si está incluida en alquiler.
 Energía hipotética: 10.000 GPU × 700 W = 7 MW; 90 días = 15,12 GWh; a USD 0,10/kWh = USD 1,512 millones, solo GPU. Equivale a 6.300 hogares-año bajo supuesto 200 kWh/mes; no es una medición chilena.
-Cifras históricas discutidas, en millones USD, pendientes de contrastar con metodología y año de Stanford/Epoch: GPT-3 4; Llama 2-70B 3,5; PaLM 2 28; GPT-4 79; Gemini 1.0 Ultra 200; Llama 3.1-405B 170. No presentar como costos auditados ni comparables sin revisar fuentes.
+Cifras históricas verificadas en Stanford AI Index 2025, figura 1.3.24, p. 66, en millones USD ajustados por inflación, estimadas mediante alquiler de cómputo: GPT-3 4; Llama 2-70B 3; PaLM 2 29; GPT-4 79; Gemini 1.0 Ultra 192; Llama 3.1-405B 170. No presentar como costos auditados ni comparables sin revisar fuentes.
 DeepSeek-V3: reporte técnico declara 2,788 millones de horas H800, tarifa supuesta USD 2/h, USD 5,576 millones para entrenamiento oficial (incluye etapas reportadas, excluye investigación y experimentos previos); 2.048 H800, 14,8 billones de tokens de preentrenamiento, 671B/37B. No equivale al costo total de crear DeepSeek.
 Órdenes de magnitud conversados, no estimaciones verificadas: USD 5–50 M para proyectos grandes optimizados, 50–500 M para proyectos competitivos, 500–1.000 M o más para programas de frontera, miles de millones para ecosistemas globales. No usarlos como clasificación económica empírica.
 Referencias: https://hai.stanford.edu/ai-index/2025-ai-index-report ; https://epoch.ai/ ; https://arxiv.org/abs/2412.19437
@@ -48,7 +48,7 @@ Referencias: https://hai.stanford.edu/ai-index/2025-ai-index-report ; https://ep
 ## 7. Latam-GPT: caso chileno y regional
 Iniciativa coordinada por CENIA con instituciones latinoamericanas para mejorar representación lingüística y cultural. Distinguir presentación pública, liberación de pesos, modelo conversacional, API y chatbot masivo. Entrenar y operar un servicio son problemas económicos diferentes.
 Registro de afirmaciones de la conversación, pendientes de comprobación documental: marzo 2025 aporte CAF USD 250.000; junio 2025 fecha inicialmente prevista; noviembre 2025 restricciones de infraestructura y aporte AWS USD 2 M en cómputo; 10 febrero 2026 presentación oficial; estado diciembre 2026 de liberación por confirmar. Se mencionaron USD 550.000 directos, presupuesto inferior a USD 4 M, infraestructura U. Tarapacá USD 5 M y comparación de USD 50 M atribuida a Rodrigo Durán. No sumar conceptos distintos. La cifra recordada por el docente de USD 1 M diarios NO está acreditada ni se puede atribuir causalmente al retraso.
-Características comentadas: arquitectura Llama 3.1, 70B, corpus regional superior a 300.000 millones de tokens, texto, español y portugués, más de 60 instituciones y 15 países. Verificar cifras, modalidad, cronología, infraestructura y especialmente si parte de pesos preentrenados o inicialización aleatoria. No afirmar entrenamiento desde cero sin evidencia.
+Características comentadas: arquitectura Llama 3.1, 70B, corpus regional superior a 300.000 millones de tokens, texto, español y portugués, más de 60 instituciones y 15 países. Verificar cifras, modalidad, cronología, infraestructura y especialmente si parte de pesos preentrenados o inicialización aleatoria. Corrección documental: el sitio oficial de recursos confirma CPT sobre Llama 3.1 y SFT; no fue entrenamiento desde cero. Véase sección 15.
 Fuentes a recuperar: CENIA, sitio oficial Latam-GPT, MinCiencia, CAF, Diario Financiero y entrevistas de febrero 2026. https://cenia.cl/ ; https://www.latamgpt.org/
 Pregunta docente: ¿por qué entrenar un modelo puede costar millones mientras ejecutarlo localmente resulta accesible? La democratización del uso y adaptación no equivale a democratizar la producción de frontera.
 
@@ -103,4 +103,39 @@ Mensaje: no se pretende formar competidores de OpenAI o Google, sino profesional
 Título tentativo de introducción: Fundamentos tecnológicos, económicos y socioculturales de la inteligencia artificial aplicada.
 
 ## 14. Pendientes antes de producir material definitivo
-Recuperar y verificar fuentes primarias de Colibrì, Haru, MoE, costos históricos y Latam-GPT; confirmar licencias y compatibilidad; diseñar y ejecutar pilotos; decidir orden, profundidad y ubicación curricular posteriormente. No se han realizado experimentos ni verificación externa en esta consolidación. No modificar Semana 0 ni programa por esta bitácora.
+Consultar la auditoría documental de la sección 15, que prevalece sobre las notas preliminares anteriores. Verificar únicamente los antecedentes residuales señalados allí si se necesitan para material definitivo; diseñar y ejecutar pilotos; decidir orden, profundidad y ubicación curricular posteriormente. No se han realizado experimentos. No modificar Semana 0 ni programa por esta bitácora.
+
+## 15. Auditoría documental y económica — 3 de diciembre de 2026
+
+Esta sección actualiza y prevalece sobre las notas preliminares de las secciones 1–7. Se verificaron documentos públicos, no facturas, ejecuciones locales ni resultados experimentales.
+
+### Fuentes técnicas
+- Colibrì: [README oficial](https://github.com/JustVugg/colibri/). Confirma inferencia jerárquica GPU/RAM/NVMe, CPU sin GPU, licencia Apache 2.0 del motor, requisitos declarados de 8 GB RAM (16 recomendados) y 22 GB libres para el modelo menor. Las licencias de los modelos son independientes. No acredita rendimiento en nuestra EC2.
+- Haru: [página oficial](https://www.higurashi.ai/haru4b/), [repositorio](https://github.com/higurashi-ai/Haru), [ficha del modelo](https://huggingface.co/higurashi-ai/Haru-4B?hardware=t4), [archivos](https://huggingface.co/higurashi-ai/Haru-4B/tree/main). Confirman full-duplex, Qwen3.5-4B como backbone, VibeVoice, 24 kHz, 7,5 Hz, Apache 2.0, nueve idiomas, implementaciones NVIDIA/MLX/vLLM-Omni. El checkpoint completo contiene otros componentes además del backbone; archivo oficial BF16 de aproximadamente 10,5 GB (repositorio 10,6 GB). Guía NVIDIA indica aproximadamente 12 GB de memoria GPU. Es modelo base de investigación, no asistente fiable de instrucciones. Los tamaños GGUF comunitarios y speech.cpp no quedaron verificados; excluir de material definitivo hasta comprobarlos.
+- MoE: [DeepSeek-V3](https://arxiv.org/abs/2412.19437) confirma 671B/37B; [Qwen3-30B-A3B-Instruct-2507](https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507?library=transformers) confirma 30,5B/3,3B. Mixtral 46,7B/12,9B aparece en fuentes secundarias; contrastar publicación primaria antes de usar la cifra. Los comandos Ollama, soporte de cuantizaciones y requisitos de entrenamiento siguen sujetos a validación práctica.
+
+### Economía: serie homogénea para material docente
+[Stanford AI Index Report 2025, figura 1.3.24, página impresa 66](https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf#page=67). Estimaciones Epoch AI mediante alquiler de cómputo, ajustadas por inflación; no costos contables.
+| Modelo | Año | Millones USD |
+|---|---:|---:|
+| GPT-3 175B | 2020 | 4 |
+| Llama 2-70B | 2023 | 3 |
+| PaLM 2 | 2023 | 29 |
+| GPT-4 | 2023 | 79 |
+| Llama 3.1-405B | 2024 | 170 |
+| Gemini 1.0 Ultra | 2024 | 192 |
+Correcciones: 3,5→3; 28→29; 200→192. No confundir con costos de desarrollo integral ni cifras de modelos de 2026.
+[DeepSeek-V3 Technical Report](https://arxiv.org/pdf/2412.19437), corroborado por [Stanford FMTI 2025](https://crfm.stanford.edu/fmti/December-2025/company-reports/DeepSeek_FinalReport_FMTI2025.html): 2.664.000 horas H800 preentrenamiento, 119.000 extensión de contexto, 5.000 postentrenamiento; total 2.788.000 × USD 2/h = USD 5.576.000. Tarifa supuesta, no factura; excluye experimentos previos e investigación. Mostrar separado de la serie Stanford por diferencias metodológicas.
+Simulaciones de sección 6 recalculadas: USD 64,8 M, USD 720.000/día, 21,6 M horas GPU, 15,12 GWh, USD 1,512 M electricidad y 6.300 hogares-año bajo los supuestos indicados. Aritmética correcta. Los rangos de inversión genéricos no tienen evidencia empírica suficiente: no utilizarlos como presupuestos de referencia.
+
+### Latam-GPT: cronología y evidencia
+- [MinCiencia, 31 marzo 2025](https://www.minciencia.gob.cl/noticias/caf-firma-convenio-con-minciencia-aportara-us250000-a-latam-gpt-a-traves-de-cenia/): aporte CAF USD 250.000 para prototipo y capacitación.
+- [Entrevista a Álvaro Soto, Diario Financiero, 2025](https://www.df.cl/df-lab/tech-negocios/alvaro-soto-director-del-centro-nacional-de-inteligencia-artificial): confirma retraso respecto a junio, dificultades de montaje en U. Tarapacá y USD 2 M en cómputo AWS vía Data Observatory; entrenamiento en Oregon. No equivale a transferencia de efectivo.
+- [CENIA, 10 febrero 2026](https://cenia.cl/2026/02/10/latam-gpt-la-primera-ia-regional-abierta-creada-con-datos-latinoamericanos/): presentación, arquitectura 70B, corpus reunido >300.000 millones de tokens, más de 60 instituciones/15 países, reducción de 25 a 9 días respecto a pruebas iniciales (64%). Corpus reunido no equivale necesariamente a tokens efectivamente procesados.
+- [Diario Financiero, febrero 2026](https://www.df.cl/df-lab/tech-empresas/esta-semana-debuta-latamgpt-el-primer-modelo-de-lenguaje-creado-en-chile): versión inicial no orientada a chatbot masivo por infraestructura; inversión U. Tarapacá cercana a USD 5 M en clúster, distinta del costo del modelo.
+- [Recursos oficiales](https://www.latamgpt.org/resources) y [FAQ www](https://www.latamgpt.org/faq): anuncian LatamGPT-SFT-1.0, CPT sobre Llama 3.1 70B y SFT, descarga y Copuchat experimental. La [FAQ sin www](https://latamgpt.org/faq) todavía dice que no existe fecha confirmada de liberación. Registrar inconsistencia de versiones; no afirmar ausencia actual de chatbot ni disponibilidad operativa comprobada. No se descargaron pesos ni se probó Copuchat. La FAQ www actualiza participación a más de 65 instituciones y cerca de 200 profesionales; conservar cifras de febrero como históricas.
+- NO confirmado: USD 1 M diario, USD 550.000 directos, presupuesto <USD 4 M y comparación USD 50 M. Excluir de cifras docentes hasta disponer de fuente específica. No sumar aportes, créditos y activos ni atribuir causalidad exclusiva al financiamiento.
+Conclusión docente: Latam-GPT es un caso de adaptación regional mediante CPT y SFT, no de entrenamiento desde inicialización aleatoria. Permite discutir costos, infraestructura, pertinencia cultural y diferencias entre modelo y producto. No afirmar eliminación de sesgos ni superioridad general.
+
+### Cierre de revisión
+Validación documental principal completada con reservas explícitas. Las cifras no acreditadas quedan excluidas del material docente, no sustituidas por conjeturas. Quedan pendientes pilotos, comprobación de detalles secundarios y secuencia curricular. No se modifica el programa ni Semana 0.
