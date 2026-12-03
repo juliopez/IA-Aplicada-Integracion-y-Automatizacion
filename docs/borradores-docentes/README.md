@@ -22,3 +22,8 @@ Ampliar profundidad conceptual, construir datasets sintéticos y notebooks repro
 ## Recursos prácticos y visuales
 - [Laboratorios y notebooks](laboratorios/README.md)
 - [Recursos visuales](visual/README.md)
+
+## Evaluación y apoyo docente
+- [Banco de 40 preguntas](evaluacion/banco-preguntas.md)
+- [Pauta](evaluacion/pauta-docente.md)
+- [Apoyo docente](evaluacion/apoyo-docente.md)
