@@ -1,0 +1,108 @@
+{"id":"T001","grupo":"acceso-0","split":"train","input":"No puedo ingresar al portal. No impide continuar el trabajo.","output":{"categoria":"acceso","prioridad":"baja"}}
+{"id":"T002","grupo":"acceso-0","split":"train","input":"No puedo ingresar al portal. No impide continuar el trabajo. Solicitud registrada por el usuario.","output":{"categoria":"acceso","prioridad":"baja"}}
+{"id":"T003","grupo":"acceso-0","split":"train","input":"No puedo ingresar al portal. Existe una alternativa temporal.","output":{"categoria":"acceso","prioridad":"media"}}
+{"id":"T004","grupo":"acceso-0","split":"train","input":"No puedo ingresar al portal. Existe una alternativa temporal. Solicitud registrada por el usuario.","output":{"categoria":"acceso","prioridad":"media"}}
+{"id":"T005","grupo":"acceso-0","split":"train","input":"No puedo ingresar al portal. Impide completar una tarea urgente.","output":{"categoria":"acceso","prioridad":"alta"}}
+{"id":"T006","grupo":"acceso-0","split":"train","input":"No puedo ingresar al portal. Impide completar una tarea urgente. Solicitud registrada por el usuario.","output":{"categoria":"acceso","prioridad":"alta"}}
+{"id":"T007","grupo":"acceso-1","split":"train","input":"Mi cuenta aparece bloqueada. No impide continuar el trabajo.","output":{"categoria":"acceso","prioridad":"baja"}}
+{"id":"T008","grupo":"acceso-1","split":"train","input":"Mi cuenta aparece bloqueada. No impide continuar el trabajo. Solicitud registrada por el usuario.","output":{"categoria":"acceso","prioridad":"baja"}}
+{"id":"T009","grupo":"acceso-1","split":"train","input":"Mi cuenta aparece bloqueada. Existe una alternativa temporal.","output":{"categoria":"acceso","prioridad":"media"}}
+{"id":"T010","grupo":"acceso-1","split":"train","input":"Mi cuenta aparece bloqueada. Existe una alternativa temporal. Solicitud registrada por el usuario.","output":{"categoria":"acceso","prioridad":"media"}}
+{"id":"T011","grupo":"acceso-1","split":"train","input":"Mi cuenta aparece bloqueada. Impide completar una tarea urgente.","output":{"categoria":"acceso","prioridad":"alta"}}
+{"id":"T012","grupo":"acceso-1","split":"train","input":"Mi cuenta aparece bloqueada. Impide completar una tarea urgente. Solicitud registrada por el usuario.","output":{"categoria":"acceso","prioridad":"alta"}}
+{"id":"T013","grupo":"acceso-2","split":"train","input":"El inicio de sesión rechaza mi clave. No impide continuar el trabajo.","output":{"categoria":"acceso","prioridad":"baja"}}
+{"id":"T014","grupo":"acceso-2","split":"train","input":"El inicio de sesión rechaza mi clave. No impide continuar el trabajo. Solicitud registrada por el usuario.","output":{"categoria":"acceso","prioridad":"baja"}}
+{"id":"T015","grupo":"acceso-2","split":"train","input":"El inicio de sesión rechaza mi clave. Existe una alternativa temporal.","output":{"categoria":"acceso","prioridad":"media"}}
+{"id":"T016","grupo":"acceso-2","split":"train","input":"El inicio de sesión rechaza mi clave. Existe una alternativa temporal. Solicitud registrada por el usuario.","output":{"categoria":"acceso","prioridad":"media"}}
+{"id":"T017","grupo":"acceso-2","split":"train","input":"El inicio de sesión rechaza mi clave. Impide completar una tarea urgente.","output":{"categoria":"acceso","prioridad":"alta"}}
+{"id":"T018","grupo":"acceso-2","split":"train","input":"El inicio de sesión rechaza mi clave. Impide completar una tarea urgente. Solicitud registrada por el usuario.","output":{"categoria":"acceso","prioridad":"alta"}}
+{"id":"T019","grupo":"acceso-3","split":"train","input":"La sesión se cierra al autenticar. No impide continuar el trabajo.","output":{"categoria":"acceso","prioridad":"baja"}}
+{"id":"T020","grupo":"acceso-3","split":"train","input":"La sesión se cierra al autenticar. No impide continuar el trabajo. Solicitud registrada por el usuario.","output":{"categoria":"acceso","prioridad":"baja"}}
+{"id":"T021","grupo":"acceso-3","split":"train","input":"La sesión se cierra al autenticar. Existe una alternativa temporal.","output":{"categoria":"acceso","prioridad":"media"}}
+{"id":"T022","grupo":"acceso-3","split":"train","input":"La sesión se cierra al autenticar. Existe una alternativa temporal. Solicitud registrada por el usuario.","output":{"categoria":"acceso","prioridad":"media"}}
+{"id":"T023","grupo":"acceso-3","split":"train","input":"La sesión se cierra al autenticar. Impide completar una tarea urgente.","output":{"categoria":"acceso","prioridad":"alta"}}
+{"id":"T024","grupo":"acceso-3","split":"train","input":"La sesión se cierra al autenticar. Impide completar una tarea urgente. Solicitud registrada por el usuario.","output":{"categoria":"acceso","prioridad":"alta"}}
+{"id":"T025","grupo":"acceso-4","split":"validation","input":"El usuario no logra entrar a la plataforma. No impide continuar el trabajo.","output":{"categoria":"acceso","prioridad":"baja"}}
+{"id":"T026","grupo":"acceso-4","split":"validation","input":"El usuario no logra entrar a la plataforma. No impide continuar el trabajo. Solicitud registrada por el usuario.","output":{"categoria":"acceso","prioridad":"baja"}}
+{"id":"T027","grupo":"acceso-4","split":"validation","input":"El usuario no logra entrar a la plataforma. Existe una alternativa temporal.","output":{"categoria":"acceso","prioridad":"media"}}
+{"id":"T028","grupo":"acceso-4","split":"validation","input":"El usuario no logra entrar a la plataforma. Existe una alternativa temporal. Solicitud registrada por el usuario.","output":{"categoria":"acceso","prioridad":"media"}}
+{"id":"T029","grupo":"acceso-4","split":"validation","input":"El usuario no logra entrar a la plataforma. Impide completar una tarea urgente.","output":{"categoria":"acceso","prioridad":"alta"}}
+{"id":"T030","grupo":"acceso-4","split":"validation","input":"El usuario no logra entrar a la plataforma. Impide completar una tarea urgente. Solicitud registrada por el usuario.","output":{"categoria":"acceso","prioridad":"alta"}}
+{"id":"T031","grupo":"acceso-5","split":"test","input":"El acceso al aula virtual falla. No impide continuar el trabajo.","output":{"categoria":"acceso","prioridad":"baja"}}
+{"id":"T032","grupo":"acceso-5","split":"test","input":"El acceso al aula virtual falla. No impide continuar el trabajo. Solicitud registrada por el usuario.","output":{"categoria":"acceso","prioridad":"baja"}}
+{"id":"T033","grupo":"acceso-5","split":"test","input":"El acceso al aula virtual falla. Existe una alternativa temporal.","output":{"categoria":"acceso","prioridad":"media"}}
+{"id":"T034","grupo":"acceso-5","split":"test","input":"El acceso al aula virtual falla. Existe una alternativa temporal. Solicitud registrada por el usuario.","output":{"categoria":"acceso","prioridad":"media"}}
+{"id":"T035","grupo":"acceso-5","split":"test","input":"El acceso al aula virtual falla. Impide completar una tarea urgente.","output":{"categoria":"acceso","prioridad":"alta"}}
+{"id":"T036","grupo":"acceso-5","split":"test","input":"El acceso al aula virtual falla. Impide completar una tarea urgente. Solicitud registrada por el usuario.","output":{"categoria":"acceso","prioridad":"alta"}}
+{"id":"T037","grupo":"servicio-0","split":"train","input":"La plataforma no responde. No impide continuar el trabajo.","output":{"categoria":"servicio","prioridad":"baja"}}
+{"id":"T038","grupo":"servicio-0","split":"train","input":"La plataforma no responde. No impide continuar el trabajo. Solicitud registrada por el usuario.","output":{"categoria":"servicio","prioridad":"baja"}}
+{"id":"T039","grupo":"servicio-0","split":"train","input":"La plataforma no responde. Existe una alternativa temporal.","output":{"categoria":"servicio","prioridad":"media"}}
+{"id":"T040","grupo":"servicio-0","split":"train","input":"La plataforma no responde. Existe una alternativa temporal. Solicitud registrada por el usuario.","output":{"categoria":"servicio","prioridad":"media"}}
+{"id":"T041","grupo":"servicio-0","split":"train","input":"La plataforma no responde. Impide completar una tarea urgente.","output":{"categoria":"servicio","prioridad":"alta"}}
+{"id":"T042","grupo":"servicio-0","split":"train","input":"La plataforma no responde. Impide completar una tarea urgente. Solicitud registrada por el usuario.","output":{"categoria":"servicio","prioridad":"alta"}}
+{"id":"T043","grupo":"servicio-1","split":"train","input":"El portal devuelve error 503. No impide continuar el trabajo.","output":{"categoria":"servicio","prioridad":"baja"}}
+{"id":"T044","grupo":"servicio-1","split":"train","input":"El portal devuelve error 503. No impide continuar el trabajo. Solicitud registrada por el usuario.","output":{"categoria":"servicio","prioridad":"baja"}}
+{"id":"T045","grupo":"servicio-1","split":"train","input":"El portal devuelve error 503. Existe una alternativa temporal.","output":{"categoria":"servicio","prioridad":"media"}}
+{"id":"T046","grupo":"servicio-1","split":"train","input":"El portal devuelve error 503. Existe una alternativa temporal. Solicitud registrada por el usuario.","output":{"categoria":"servicio","prioridad":"media"}}
+{"id":"T047","grupo":"servicio-1","split":"train","input":"El portal devuelve error 503. Impide completar una tarea urgente.","output":{"categoria":"servicio","prioridad":"alta"}}
+{"id":"T048","grupo":"servicio-1","split":"train","input":"El portal devuelve error 503. Impide completar una tarea urgente. Solicitud registrada por el usuario.","output":{"categoria":"servicio","prioridad":"alta"}}
+{"id":"T049","grupo":"servicio-2","split":"train","input":"La aplicación queda cargando. No impide continuar el trabajo.","output":{"categoria":"servicio","prioridad":"baja"}}
+{"id":"T050","grupo":"servicio-2","split":"train","input":"La aplicación queda cargando. No impide continuar el trabajo. Solicitud registrada por el usuario.","output":{"categoria":"servicio","prioridad":"baja"}}
+{"id":"T051","grupo":"servicio-2","split":"train","input":"La aplicación queda cargando. Existe una alternativa temporal.","output":{"categoria":"servicio","prioridad":"media"}}
+{"id":"T052","grupo":"servicio-2","split":"train","input":"La aplicación queda cargando. Existe una alternativa temporal. Solicitud registrada por el usuario.","output":{"categoria":"servicio","prioridad":"media"}}
+{"id":"T053","grupo":"servicio-2","split":"train","input":"La aplicación queda cargando. Impide completar una tarea urgente.","output":{"categoria":"servicio","prioridad":"alta"}}
+{"id":"T054","grupo":"servicio-2","split":"train","input":"La aplicación queda cargando. Impide completar una tarea urgente. Solicitud registrada por el usuario.","output":{"categoria":"servicio","prioridad":"alta"}}
+{"id":"T055","grupo":"servicio-3","split":"train","input":"El servicio de matrícula está caído. No impide continuar el trabajo.","output":{"categoria":"servicio","prioridad":"baja"}}
+{"id":"T056","grupo":"servicio-3","split":"train","input":"El servicio de matrícula está caído. No impide continuar el trabajo. Solicitud registrada por el usuario.","output":{"categoria":"servicio","prioridad":"baja"}}
+{"id":"T057","grupo":"servicio-3","split":"train","input":"El servicio de matrícula está caído. Existe una alternativa temporal.","output":{"categoria":"servicio","prioridad":"media"}}
+{"id":"T058","grupo":"servicio-3","split":"train","input":"El servicio de matrícula está caído. Existe una alternativa temporal. Solicitud registrada por el usuario.","output":{"categoria":"servicio","prioridad":"media"}}
+{"id":"T059","grupo":"servicio-3","split":"train","input":"El servicio de matrícula está caído. Impide completar una tarea urgente.","output":{"categoria":"servicio","prioridad":"alta"}}
+{"id":"T060","grupo":"servicio-3","split":"train","input":"El servicio de matrícula está caído. Impide completar una tarea urgente. Solicitud registrada por el usuario.","output":{"categoria":"servicio","prioridad":"alta"}}
+{"id":"T061","grupo":"servicio-4","split":"validation","input":"La página institucional no abre. No impide continuar el trabajo.","output":{"categoria":"servicio","prioridad":"baja"}}
+{"id":"T062","grupo":"servicio-4","split":"validation","input":"La página institucional no abre. No impide continuar el trabajo. Solicitud registrada por el usuario.","output":{"categoria":"servicio","prioridad":"baja"}}
+{"id":"T063","grupo":"servicio-4","split":"validation","input":"La página institucional no abre. Existe una alternativa temporal.","output":{"categoria":"servicio","prioridad":"media"}}
+{"id":"T064","grupo":"servicio-4","split":"validation","input":"La página institucional no abre. Existe una alternativa temporal. Solicitud registrada por el usuario.","output":{"categoria":"servicio","prioridad":"media"}}
+{"id":"T065","grupo":"servicio-4","split":"validation","input":"La página institucional no abre. Impide completar una tarea urgente.","output":{"categoria":"servicio","prioridad":"alta"}}
+{"id":"T066","grupo":"servicio-4","split":"validation","input":"La página institucional no abre. Impide completar una tarea urgente. Solicitud registrada por el usuario.","output":{"categoria":"servicio","prioridad":"alta"}}
+{"id":"T067","grupo":"servicio-5","split":"test","input":"El sistema muestra error de conexión. No impide continuar el trabajo.","output":{"categoria":"servicio","prioridad":"baja"}}
+{"id":"T068","grupo":"servicio-5","split":"test","input":"El sistema muestra error de conexión. No impide continuar el trabajo. Solicitud registrada por el usuario.","output":{"categoria":"servicio","prioridad":"baja"}}
+{"id":"T069","grupo":"servicio-5","split":"test","input":"El sistema muestra error de conexión. Existe una alternativa temporal.","output":{"categoria":"servicio","prioridad":"media"}}
+{"id":"T070","grupo":"servicio-5","split":"test","input":"El sistema muestra error de conexión. Existe una alternativa temporal. Solicitud registrada por el usuario.","output":{"categoria":"servicio","prioridad":"media"}}
+{"id":"T071","grupo":"servicio-5","split":"test","input":"El sistema muestra error de conexión. Impide completar una tarea urgente.","output":{"categoria":"servicio","prioridad":"alta"}}
+{"id":"T072","grupo":"servicio-5","split":"test","input":"El sistema muestra error de conexión. Impide completar una tarea urgente. Solicitud registrada por el usuario.","output":{"categoria":"servicio","prioridad":"alta"}}
+{"id":"T073","grupo":"otro-0","split":"train","input":"Solicito información sobre horarios. No impide continuar el trabajo.","output":{"categoria":"otro","prioridad":"baja"}}
+{"id":"T074","grupo":"otro-0","split":"train","input":"Solicito información sobre horarios. No impide continuar el trabajo. Solicitud registrada por el usuario.","output":{"categoria":"otro","prioridad":"baja"}}
+{"id":"T075","grupo":"otro-0","split":"train","input":"Solicito información sobre horarios. Existe una alternativa temporal.","output":{"categoria":"otro","prioridad":"media"}}
+{"id":"T076","grupo":"otro-0","split":"train","input":"Solicito información sobre horarios. Existe una alternativa temporal. Solicitud registrada por el usuario.","output":{"categoria":"otro","prioridad":"media"}}
+{"id":"T077","grupo":"otro-0","split":"train","input":"Solicito información sobre horarios. Impide completar una tarea urgente.","output":{"categoria":"otro","prioridad":"alta"}}
+{"id":"T078","grupo":"otro-0","split":"train","input":"Solicito información sobre horarios. Impide completar una tarea urgente. Solicitud registrada por el usuario.","output":{"categoria":"otro","prioridad":"alta"}}
+{"id":"T079","grupo":"otro-1","split":"train","input":"Necesito orientación sobre un trámite. No impide continuar el trabajo.","output":{"categoria":"otro","prioridad":"baja"}}
+{"id":"T080","grupo":"otro-1","split":"train","input":"Necesito orientación sobre un trámite. No impide continuar el trabajo. Solicitud registrada por el usuario.","output":{"categoria":"otro","prioridad":"baja"}}
+{"id":"T081","grupo":"otro-1","split":"train","input":"Necesito orientación sobre un trámite. Existe una alternativa temporal.","output":{"categoria":"otro","prioridad":"media"}}
+{"id":"T082","grupo":"otro-1","split":"train","input":"Necesito orientación sobre un trámite. Existe una alternativa temporal. Solicitud registrada por el usuario.","output":{"categoria":"otro","prioridad":"media"}}
+{"id":"T083","grupo":"otro-1","split":"train","input":"Necesito orientación sobre un trámite. Impide completar una tarea urgente.","output":{"categoria":"otro","prioridad":"alta"}}
+{"id":"T084","grupo":"otro-1","split":"train","input":"Necesito orientación sobre un trámite. Impide completar una tarea urgente. Solicitud registrada por el usuario.","output":{"categoria":"otro","prioridad":"alta"}}
+{"id":"T085","grupo":"otro-2","split":"train","input":"Quiero consultar el procedimiento de soporte. No impide continuar el trabajo.","output":{"categoria":"otro","prioridad":"baja"}}
+{"id":"T086","grupo":"otro-2","split":"train","input":"Quiero consultar el procedimiento de soporte. No impide continuar el trabajo. Solicitud registrada por el usuario.","output":{"categoria":"otro","prioridad":"baja"}}
+{"id":"T087","grupo":"otro-2","split":"train","input":"Quiero consultar el procedimiento de soporte. Existe una alternativa temporal.","output":{"categoria":"otro","prioridad":"media"}}
+{"id":"T088","grupo":"otro-2","split":"train","input":"Quiero consultar el procedimiento de soporte. Existe una alternativa temporal. Solicitud registrada por el usuario.","output":{"categoria":"otro","prioridad":"media"}}
+{"id":"T089","grupo":"otro-2","split":"train","input":"Quiero consultar el procedimiento de soporte. Impide completar una tarea urgente.","output":{"categoria":"otro","prioridad":"alta"}}
+{"id":"T090","grupo":"otro-2","split":"train","input":"Quiero consultar el procedimiento de soporte. Impide completar una tarea urgente. Solicitud registrada por el usuario.","output":{"categoria":"otro","prioridad":"alta"}}
+{"id":"T091","grupo":"otro-3","split":"train","input":"Solicito el manual de usuario. No impide continuar el trabajo.","output":{"categoria":"otro","prioridad":"baja"}}
+{"id":"T092","grupo":"otro-3","split":"train","input":"Solicito el manual de usuario. No impide continuar el trabajo. Solicitud registrada por el usuario.","output":{"categoria":"otro","prioridad":"baja"}}
+{"id":"T093","grupo":"otro-3","split":"train","input":"Solicito el manual de usuario. Existe una alternativa temporal.","output":{"categoria":"otro","prioridad":"media"}}
+{"id":"T094","grupo":"otro-3","split":"train","input":"Solicito el manual de usuario. Existe una alternativa temporal. Solicitud registrada por el usuario.","output":{"categoria":"otro","prioridad":"media"}}
+{"id":"T095","grupo":"otro-3","split":"train","input":"Solicito el manual de usuario. Impide completar una tarea urgente.","output":{"categoria":"otro","prioridad":"alta"}}
+{"id":"T096","grupo":"otro-3","split":"train","input":"Solicito el manual de usuario. Impide completar una tarea urgente. Solicitud registrada por el usuario.","output":{"categoria":"otro","prioridad":"alta"}}
+{"id":"T097","grupo":"otro-4","split":"validation","input":"Necesito saber dónde enviar una consulta. No impide continuar el trabajo.","output":{"categoria":"otro","prioridad":"baja"}}
+{"id":"T098","grupo":"otro-4","split":"validation","input":"Necesito saber dónde enviar una consulta. No impide continuar el trabajo. Solicitud registrada por el usuario.","output":{"categoria":"otro","prioridad":"baja"}}
+{"id":"T099","grupo":"otro-4","split":"validation","input":"Necesito saber dónde enviar una consulta. Existe una alternativa temporal.","output":{"categoria":"otro","prioridad":"media"}}
+{"id":"T100","grupo":"otro-4","split":"validation","input":"Necesito saber dónde enviar una consulta. Existe una alternativa temporal. Solicitud registrada por el usuario.","output":{"categoria":"otro","prioridad":"media"}}
+{"id":"T101","grupo":"otro-4","split":"validation","input":"Necesito saber dónde enviar una consulta. Impide completar una tarea urgente.","output":{"categoria":"otro","prioridad":"alta"}}
+{"id":"T102","grupo":"otro-4","split":"validation","input":"Necesito saber dónde enviar una consulta. Impide completar una tarea urgente. Solicitud registrada por el usuario.","output":{"categoria":"otro","prioridad":"alta"}}
+{"id":"T103","grupo":"otro-5","split":"test","input":"Busco información sobre atención. No impide continuar el trabajo.","output":{"categoria":"otro","prioridad":"baja"}}
+{"id":"T104","grupo":"otro-5","split":"test","input":"Busco información sobre atención. No impide continuar el trabajo. Solicitud registrada por el usuario.","output":{"categoria":"otro","prioridad":"baja"}}
+{"id":"T105","grupo":"otro-5","split":"test","input":"Busco información sobre atención. Existe una alternativa temporal.","output":{"categoria":"otro","prioridad":"media"}}
+{"id":"T106","grupo":"otro-5","split":"test","input":"Busco información sobre atención. Existe una alternativa temporal. Solicitud registrada por el usuario.","output":{"categoria":"otro","prioridad":"media"}}
+{"id":"T107","grupo":"otro-5","split":"test","input":"Busco información sobre atención. Impide completar una tarea urgente.","output":{"categoria":"otro","prioridad":"alta"}}
+{"id":"T108","grupo":"otro-5","split":"test","input":"Busco información sobre atención. Impide completar una tarea urgente. Solicitud registrada por el usuario.","output":{"categoria":"otro","prioridad":"alta"}}
