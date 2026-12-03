@@ -18,3 +18,7 @@ Cada módulo contiene objetivos, desarrollo, ejemplos, actividad, preguntas con 
 
 ## Próximos productos
 Ampliar profundidad conceptual, construir datasets sintéticos y notebooks reproducibles, ejecutar pilotos, elaborar presentaciones y guías de estudiantes, definir secuencia y criterios de evaluación con el docente. No confundir los borradores con guías autónomas validadas.
+
+## Recursos prácticos y visuales
+- [Laboratorios y notebooks](laboratorios/README.md)
+- [Recursos visuales](visual/README.md)
