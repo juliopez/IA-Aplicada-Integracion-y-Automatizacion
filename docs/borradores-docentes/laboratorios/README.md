@@ -7,3 +7,9 @@ Material experimental, no guía validada. Dataset 108 casos sintéticos (72 entr
 - [Guardrails](guardrails.py): simulación de autorización por propietario.
 - [Pruebas](test_laboratorios.py): ejecutar desde esta carpeta con python -m unittest -v.
 Los notebooks no tienen salidas ni resultados inventados. Ejecutar pilotos antes de asignar a estudiantes. No modifica infraestructura, programa ni Semana 0.
+
+## Segunda iteración
+- [NB03 QLoRA](NB03_qlora.ipynb): base NF4 y adaptadores.
+- [NB04 cuantización propia](NB04_cuantizacion_propia.ipynb): importación y conversión Ollama.
+- [Guía autónoma borrador](guia-autonoma-borrador.md).
+Todos pendientes de ejecución piloto.
